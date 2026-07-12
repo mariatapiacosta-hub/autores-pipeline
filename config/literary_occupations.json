@@ -1,0 +1,32 @@
+{
+  "_comment": "Conjunto de ocupaciones (P106 de Wikidata) consideradas 'autor de libros'. Es una decisión de dominio (qué cuenta como ocupación literaria), NO una lista de personas. Derivado empíricamente por muestreo aleatorio de 50 filas del seed en 10 rondas sin repetición, con curva de saturación (0 ocupaciones nuevas en la ronda 10) que valida la cobertura; ver notebooks/03_resolve_authors_wikidata.ipynb (sección 3.3) y ai-usage/paso-7-correccion-muestreo-ocupaciones.md. Incluye 'non-fiction writer' y 'diarist', conservadas de validaciones previas (bell hooks, Anne Frank) aunque no reaparecieran en la muestra. Para adaptar el pipeline a otro seed, edita este fichero (no el código): añade o quita pares QID->etiqueta bajo 'occupations'.",
+  "occupations": {
+    "Q36180": "writer",
+    "Q6625963": "novelist",
+    "Q49757": "poet",
+    "Q214917": "playwright",
+    "Q15949613": "short story writer",
+    "Q12144794": "prose writer",
+    "Q18814623": "autobiographer",
+    "Q482980": "author",
+    "Q4853732": "children's writer",
+    "Q11606860": "picture book writer",
+    "Q1209498": "poet lawyer",
+    "Q18939491": "diarist",
+    "Q11774202": "essayist",
+    "Q18844224": "science fiction writer",
+    "Q3579035": "travel writer",
+    "Q3745071": "science writer",
+    "Q140197632": "satirical novelist",
+    "Q22073916": "tragedy writer",
+    "Q9334029": "satirist",
+    "Q3606216": "aphorist",
+    "Q11499929": "man of letters",
+    "Q12406482": "humorist",
+    "Q16254673": "pamphleteer",
+    "Q3330547": "chronicler",
+    "Q864380": "biographer",
+    "Q8178443": "librettist",
+    "Q15980158": "non-fiction writer"
+  }
+}
